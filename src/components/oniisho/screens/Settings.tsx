@@ -42,6 +42,12 @@ export default function SettingsScreen() {
     const data = exportBackup()
     const json = JSON.stringify(data, null, 2)
     const name = `oniisho-backup-${new Date().toISOString().slice(0, 10)}.json`
+    /* inside the Android shell the native bridge writes the file to Downloads */
+    const native = (window as unknown as { OniishoNative?: { saveFile: (n: string, c: string) => void } }).OniishoNative
+    if (native?.saveFile) {
+      native.saveFile(name, json)
+      return
+    }
     try {
       const blob = new Blob([json], { type: 'application/json' })
       const url = URL.createObjectURL(blob)
