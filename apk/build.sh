@@ -14,6 +14,7 @@ BT=$SDK/bt/android-14
 PLAT=$SDK/plat/android-34/android.jar
 ECJ=$SDK/ecj.jar
 WK=$SDK/webkit-jars
+CORE=$SDK/core-jars/core-pair.jar
 VER=1.0.0-beta.2
 
 cd "$ROOT/apk"
@@ -32,12 +33,12 @@ echo "[2/7] linking resources + packaging assets…"
 echo "[3/7] compiling java…"
 find java gen -name '*.java' > sources.txt
 java -jar "$ECJ" -source 8 -target 8 -nowarn \
-  -classpath "$PLAT:$WK/classes.jar:$WK/annotation-jvm.jar" -d classes @sources.txt
+  -classpath "$PLAT:$WK/classes.jar:$WK/annotation-jvm.jar:$CORE" -d classes @sources.txt
 
 echo "[4/7] dexing…"
 find classes -name '*.class' > dexlist.txt
 "$BT/d8" --release --lib "$PLAT" --min-api 24 --output out \
-  "$WK/classes.jar" "$WK/annotation-jvm.jar" $(cat dexlist.txt)
+  "$WK/classes.jar" "$WK/annotation-jvm.jar" "$CORE" $(cat dexlist.txt)
 
 echo "[5/7] packing classes.dex…"
 (cd out && zip -q -u unsigned.apk classes.dex)

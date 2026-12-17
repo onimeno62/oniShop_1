@@ -35,7 +35,7 @@ import java.util.HashMap;
 import androidx.webkit.WebViewAssetLoader;
 
 /**
- * Oniisho v1.0.0-beta.1 shell — serves the static export (assets/www) at the
+ * oniShop1 v1.0.0-beta.2 shell — serves the static export (assets/www) at the
  * stable origin https://localhost via androidx.webkit.WebViewAssetLoader, so
  * localStorage survives app updates. Absolutely nothing in onCreate may crash
  * the process: any failure shows a readable error screen instead.
@@ -254,7 +254,7 @@ public class MainActivity extends Activity {
         root.setBackgroundColor(0xFFF7F7F6);
 
         TextView title = new TextView(this);
-        title.setText("خطا در راه‌اندازی اونیشو");
+        title.setText("خطا در راه‌اندازی oniShop1");
         title.setTextSize(18);
         title.setTextColor(0xFF0F766E);
         root.addView(title);

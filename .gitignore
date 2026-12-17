@@ -51,4 +51,21 @@ prompt
 
 server.log
 # Skills directory
-/skills/
+/skills/upload/
+.release-body.md
+.release-payload.json
+skills/
+analysis/
+tool-results/
+download/
+apk/out/unsigned.apk
+apk/out/aligned.apk
+*.idsig
+.env
+.zscripts
+Caddyfile
+db/
+examples/
+mini-services/
+tests/
+upload/

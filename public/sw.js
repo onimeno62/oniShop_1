@@ -1,9 +1,9 @@
-/* Oniisho service worker — v1.0.0 (PWA, fully offline capable)
+/* oniShop1 service worker — v1.0.0 (PWA, fully offline capable)
  * Strategy: network-first with cache fallback.
  *  - Online: always fetch fresh (never serves a stale chunk after an app update).
  *  - Offline: every visited resource is replayed from cache; navigations fall back to the app shell "/".
  */
-const CACHE = 'oniisho-v1.0.0';
+const CACHE = 'onishop1-v1.0.0';
 const CORE = ['/', '/manifest.json', '/icons/icon-192.png', '/icons/icon-512.png', '/fonts/Vazirmatn-var.woff2'];
 
 self.addEventListener('install', (event) => {

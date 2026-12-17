@@ -1,0 +1,2 @@
+java/com/oniisho/app/MainActivity.java
+gen/com/oniisho/app/R.java

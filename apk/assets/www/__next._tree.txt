@@ -1,0 +1,2 @@
+:HL["/_next/static/css/9a4c49db20e58693.css","style"]
+0:{"buildId":"z1oJEJ_uBW3o09BzmuOmb","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
