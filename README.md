@@ -1,4 +1,4 @@
-# اونیشو (Oniisho) — نسخهٔ ۱٫۰٫۰
+# oniShop1 (Oniisho) — نسخهٔ ۱٫۰٫۰
 
 برنامهٔ آفلاین مدیریت انبار، فروش و حسابات فروشگاه‌های کوچک — PWA تمام‌فارسی و راست‌به‌چپ.
 
@@ -16,6 +16,16 @@ bun install
 bun run db:push
 bun run dev   # http://localhost:3000
 ```
+
+## ساخت APK اندروید (بدون Gradle)
+```bash
+BUILD_EXPORT=1 next build --webpack   # خروجی استاتیک در out/
+cp -r out/. apk/assets/www/
+bash apk/build.sh                      # aapt2 + ecj + d8 + zipalign + apksigner
+```
+پوستهٔ اندروید از `androidx.webkit.WebViewAssetLoader` با مبدأ پایدار `https://localhost`
+استفاده می‌کند تا localStorage بعد از آپدیت پاک نشود؛ هر خطای راه‌اندازی به‌جای
+کرش، صفحهٔ خطای خوانا نشان می‌دهد. مبدأ پکیج: `com.oniisho.app` (برای ارتقای درجا ثابت نگه داشته شده).
 
 ## نصب روی گوشی (PWA)
 لینک برنامه را در کروم باز کنید → منوی سه‌نقطه → «افزودن به صفحهٔ اصلی».

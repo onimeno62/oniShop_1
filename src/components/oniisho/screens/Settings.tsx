@@ -41,7 +41,7 @@ export default function SettingsScreen() {
   const doExport = () => {
     const data = exportBackup()
     const json = JSON.stringify(data, null, 2)
-    const name = `oniisho-backup-${new Date().toISOString().slice(0, 10)}.json`
+    const name = `onishop1-backup-${new Date().toISOString().slice(0, 10)}.json`
     /* inside the Android shell the native bridge writes the file to Downloads */
     const native = (window as unknown as { OniishoNative?: { saveFile: (n: string, c: string) => void } }).OniishoNative
     if (native?.saveFile) {
@@ -144,7 +144,7 @@ export default function SettingsScreen() {
               <Smartphone className="w-5 h-5" />
             </div>
             <p className="text-xs text-stone-500 leading-5">
-              اونیشو را نصب کنید تا مثل یک برنامهٔ معمولی، تمام‌صفحه و کاملاً آفلاین اجرا شود.
+              oniShop1 را نصب کنید تا مثل یک برنامهٔ معمولی، تمام‌صفحه و کاملاً آفلاین اجرا شود.
             </p>
           </div>
           {canInstall && (
@@ -221,7 +221,7 @@ export default function SettingsScreen() {
       </Section>
 
       <p className="text-center text-[11px] text-stone-400">
-        اونیشو — نسخهٔ ۱٫۰٫۰ · کاملاً آفلاین · بدون نیاز به ثبت‌نام
+        oniShop1 — نسخهٔ ۱٫۰٫۰ · کاملاً آفلاین · بدون نیاز به ثبت‌نام
       </p>
 
       <Modal open={sampleOpen} onClose={() => setSampleOpen(false)} title="دادهٔ نمونه">

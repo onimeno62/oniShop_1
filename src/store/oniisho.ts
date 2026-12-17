@@ -242,7 +242,7 @@ export function buildSampleData(): BackupData {
   return {
     settings: {
       ...DEFAULT_SETTINGS,
-      shopName: 'نوشت‌افزار اونیشو',
+      shopName: 'فروشگاه نمونه',
       phone: '021-88776655',
       address: 'تهران، بازار بزرگ، راسته کاغذ، پلاک ۱۲',
       sampleLoaded: true,
@@ -694,7 +694,7 @@ export const useOniisho = create<OniishoState>()(
         if (!data || typeof data !== 'object') return { ok: false, error: 'فایل پشتیبان معتبر نیست' }
         const d = data as Partial<BackupData>
         if (!d.settings || typeof d.settings.shopName !== 'string')
-          return { ok: false, error: 'فایل پشتیبان متعلق به اونیشو نیست' }
+          return { ok: false, error: 'فایل پشتیبان معتبر نیست (متعلق به oniShop1 نمی‌باشد)' }
         const arr = (v: unknown) => (Array.isArray(v) ? v : [])
         set({
           settings: { ...DEFAULT_SETTINGS, ...d.settings },

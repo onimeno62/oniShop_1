@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ---------------------------------------------------------------------------
-# Oniisho v1.0.0-beta.1 APK build — no Gradle
+# oniShop1 v1.0.0-beta.2 APK build — no Gradle
 # (aapt2 + ecj + d8 + zipalign + apksigner)
 # Shell serves assets/www through androidx.webkit.WebViewAssetLoader at the
 # stable origin https://localhost (localStorage survives app updates).
@@ -14,7 +14,7 @@ BT=$SDK/bt/android-14
 PLAT=$SDK/plat/android-34/android.jar
 ECJ=$SDK/ecj.jar
 WK=$SDK/webkit-jars
-VER=1.0.0-beta.1
+VER=1.0.0-beta.2
 
 cd "$ROOT/apk"
 
@@ -48,7 +48,7 @@ echo "[6/7] zipalign…"
 echo "[7/7] signing…"
 "$BT/apksigner" sign \
   --ks oniisho.keystore --ks-pass pass:oniisho123 --ks-key-alias oniisho \
-  --out "out/Oniisho-v$VER.apk" out/aligned.apk
+  --out "out/oniShop1-v$VER.apk" out/aligned.apk
 
-"$BT/apksigner" verify --print-certs "out/Oniisho-v$VER.apk" | head -4
-echo "BUILD OK → apk/out/Oniisho-v$VER.apk"
+"$BT/apksigner" verify --print-certs "out/oniShop1-v$VER.apk" | head -4
+echo "BUILD OK → apk/out/oniShop1-v$VER.apk"

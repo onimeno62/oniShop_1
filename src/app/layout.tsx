@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'اونیشو | مدیریت هوشمند فروشگاه',
+  title: 'oniShop1 | مدیریت هوشمند فروشگاه',
   description: 'برنامه آفلاین مدیریت انبار، فروش و حسابات فروشگاه‌های کوچک',
-  applicationName: 'Oniisho',
+  applicationName: 'oniShop1',
   manifest: '/manifest.json',
   icons: {
     icon: [
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
-    title: 'اونیشو',
+    title: 'oniShop1',
   },
 }
 
