@@ -15,7 +15,7 @@ PLAT=$SDK/plat/android-34/android.jar
 ECJ=$SDK/ecj.jar
 WK=$SDK/webkit-jars
 CORE=$SDK/core-jars/core-pair.jar
-VER=1.0.0-beta.2
+VER=1.0.0-beta.3
 
 cd "$ROOT/apk"
 

@@ -221,7 +221,7 @@ export default function SettingsScreen() {
       </Section>
 
       <p className="text-center text-[11px] text-stone-400">
-        oniShop1 — نسخهٔ ۱٫۰٫۰ بتا ۲ · کاملاً آفلاین · بدون نیاز به ثبت‌نام
+        oniShop1 — نسخهٔ ۱٫۰٫۰ بتا ۳ · کاملاً آفلاین · بدون نیاز به ثبت‌نام
       </p>
 
       <Modal open={sampleOpen} onClose={() => setSampleOpen(false)} title="دادهٔ نمونه">
